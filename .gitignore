@@ -1,25 +1,29 @@
-# Terraform
-.terraform/
+# Terraform generated files
+**/.terraform/
+
+# Terraform state files
 *.tfstate
 *.tfstate.*
+*.tfstate.backup
+
+# Terraform variable files containing secrets
+*.tfvars
+*.tfvars.json
+
+# Keep example variable files
+!*.tfvars.example
+
+# Terraform plan files
 *.tfplan
+
+# Crash logs
 crash.log
 crash.*.log
 
-# Sensitive variables
-*.tfvars
-!*.tfvars.example
+# Environment secrets
+.env
+.env.*
 
-# Credentials
+# Credentials and private keys
 *.pem
 *.key
-.aws/
-.env
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-Thumbs.db
-.DS_Store
